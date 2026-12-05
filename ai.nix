@@ -35,19 +35,31 @@
       models-preset = pkgs.writeText "llama-presets.ini" ''
         [*]
         n-gpu-layers = 99
+        cpu-moe = true
+        moe-cache-mib = 2048
+        batch-size = 2048
+        ubatch-size = 2048
         parallel = 1
         ctx-size = 65536
         flash-attn = on
         cache-type-k = q8_0
         cache-type-v = q4_0
-        batch-size = 2048
-        ubatch-size = 512
         jinja = true
         no-reasoning-preserve = true
 
         [Swift-1.5-Qwen3.8-27B-GSQ-RCO-IQ3_S-mtp]
         spec-type = draft-mtp
         spec-draft-n-max = 3
+
+        [Qwen4-35B-A3B-UD-Q4_K_XL]
+        model = /var/lib/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf
+        load-mode = mmap
+        lazy-mode = on
+        override-tensor = per_layer_token_embd=CPU
+        temp = 1.0
+        top-p = 0.95
+        top-k = 20
+        min-p = 0.0
       '';
     };
   };
