@@ -44,7 +44,7 @@
   };
 
 
-  boot.kernelPackages = pkgs.linuxPackages_latest;
+  boot.kernelPackages = pkgs.linuxPackages;
 
   # Extra Kernel Modules - v4l2loopback
   boot.extraModulePackages = with config.boot.kernelPackages; [
