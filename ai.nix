@@ -1,4 +1,4 @@
-{ config, pkgs, lib, ... }:
+{ config, pkgs, lib, inputs, ... }:
 {
   services.open-webui = {
     enable = true;
@@ -36,7 +36,6 @@
         [*]
         n-gpu-layers = 99
         cpu-moe = true
-        moe-cache-mib = 2048
         batch-size = 2048
         ubatch-size = 2048
         parallel = 1
@@ -46,6 +45,7 @@
         cache-type-v = q4_0
         jinja = true
         no-reasoning-preserve = true
+        sleep-idle-seconds = 1800
 
         [Swift-1.5-Qwen3.8-27B-GSQ-RCO-IQ3_S-mtp]
         spec-type = draft-mtp
@@ -55,11 +55,19 @@
         model = /var/lib/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf
         load-mode = mmap
         lazy-mode = on
+        spec-type = draft-mtp
+        spec-draft-n-max = 1
+        n-cpu-moe = 14
+        moe-cache-mib = 8492
+        moe-cache-cpu-share = 0.95
         override-tensor = per_layer_token_embd=CPU
         temp = 1.0
         top-p = 0.95
         top-k = 20
         min-p = 0.0
+        ctx-size = 131072
+        cache-type-k = q8_0
+        cache-type-v = q8_0
       '';
     };
   };

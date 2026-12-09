@@ -25,11 +25,6 @@
       # Optional but recommended to limit the size of your system closure.
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    llama-src = {
-      url = "github:ggml-org/llama.cpp/3cf03257f219afbe7334045ff7c6a06ac68c627d";
-      flake = false;
-    };
   };
 
   outputs = inputs@{ nixpkgs, sops-nix, home-manager, nixvim, lanzaboote, disko, ... }: {
