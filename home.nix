@@ -67,7 +67,6 @@ home.sessionVariables = {
     findutils
     fzf
     glow # view markdown in the terminal
-    hollywood
     httpie # replace curl for cleaner jq like output
     jq
     kitty
@@ -91,6 +90,8 @@ home.sessionVariables = {
     marksman
     nil
     nodejs
+    opencode
+    openssl
     pyright
     stylua
     typescript-language-server

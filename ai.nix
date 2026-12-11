@@ -66,7 +66,7 @@
         top-p = 0.95
         top-k = 20
         min-p = 0.0
-        ctx-size = 131072
+        ctx-size = 200000
         cache-type-k = q8_0
         cache-type-v = q8_0
       '';
