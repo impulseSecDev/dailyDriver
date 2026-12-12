@@ -84,6 +84,7 @@ home.sessionVariables = {
     # --- DEVELOPMENT, EDITORS & LANGUAGE SERVERS ---
     bash-language-server
     devbox
+    docker-sbx
     godot
     llama-cpp
     lua-language-server

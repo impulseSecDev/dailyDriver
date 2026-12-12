@@ -59,7 +59,8 @@
         spec-type = draft-mtp
         spec-draft-n-max = 1
         n-cpu-moe = 14
-        moe-cache-mib = 8492
+        moe-cache-mib = 4096
+        # moe-cache-mib = 8492
         moe-cache-cpu-share = 0.95
         override-tensor = per_layer_token_embd=CPU
         temp = 1.0
