@@ -51,7 +51,7 @@
         spec-type = draft-mtp
         spec-draft-n-max = 3
 
-        [Qwen4-35B-A3B-UD-Q4_K_XL]
+        [Qwen4]
         model = /var/lib/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf
         mmproj = /var/lib/models/Qwen4-35B-A3B-GGUF/mmproj-BF16.gguf
         load-mode = mmap

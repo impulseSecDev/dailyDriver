@@ -85,6 +85,7 @@ home.sessionVariables = {
     bash-language-server
     devbox
     docker-sbx
+    gh
     godot
     llama-cpp
     lua-language-server
@@ -95,6 +96,7 @@ home.sessionVariables = {
     openssl
     pyright
     stylua
+    tea
     typescript-language-server
     via #keyboard configuration
     web-ext # manage & sign browser extensions
@@ -156,7 +158,7 @@ home.sessionVariables = {
 
     # --- VIRTUALIZATION, CONTAINERS & GAMING ---
     bs-manager
-    cisco-packet-tracer_9
+    #cisco-packet-tracer_9
     distrobox
     furmark
     intiface-central
@@ -174,7 +176,7 @@ home.sessionVariables = {
     bitwarden-desktop
     burpsuite
     easyeffects
-    gh
+    freecad
     gnome-pomodoro
     gnome-software
     impression
