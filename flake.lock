@@ -22,11 +22,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796912355,
-        "narHash": "sha256-wqU68YYaaIq4x24qBe3IrlnOwxrB5DPYrHY2gbDIcWs=",
+        "lastModified": 1797255597,
+        "narHash": "sha256-JmALrym7jFLg1smW4prFfy1QQRjbe61HKHvqlVOuNlk=",
         "owner": "nix-community",
         "repo": "disko",
-        "rev": "e1bafa5eb173b5449fd61e5cb39ec175418fb15e",
+        "rev": "6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb",
         "type": "github"
       },
       "original": {
@@ -119,11 +119,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796790674,
-        "narHash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY=",
+        "lastModified": 1797138132,
+        "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
+        "rev": "e07373d2912055ee814b53067971ab098ac153d6",
         "type": "github"
       },
       "original": {
@@ -158,17 +158,33 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797080292,
-        "narHash": "sha256-3mF2ogujay/k3XYNtmaOzrl4odsnmiz2b6v5ksj+dVk=",
-        "owner": "Skyb0rg007",
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+        "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "1dd0cb054f71db7bbdcfa16653bf4bf332348213",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "type": "github"
       },
       "original": {
-        "owner": "Skyb0rg007",
-        "ref": "llmman",
+        "owner": "nixos",
+        "ref": "nixos-unstable",
         "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-sbx": {
+      "locked": {
+        "lastModified": 1797133034,
+        "narHash": "sha256-b7+XMINgca0j7QSWVRHLiVJSvONg8MK4kpoGaPW9m8M=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "374af6f584c528593643db75d27f7df46c6d8360",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "374af6f584c528593643db75d27f7df46c6d8360",
         "type": "github"
       }
     },
@@ -238,6 +254,7 @@
         "home-manager": "home-manager",
         "lanzaboote": "lanzaboote",
         "nixpkgs": "nixpkgs",
+        "nixpkgs-sbx": "nixpkgs-sbx",
         "nixvim": "nixvim",
         "sops-nix": "sops-nix"
       }
