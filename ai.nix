@@ -69,6 +69,24 @@
         ctx-size = 200000
         cache-type-k = q8_0
         cache-type-v = q8_0
+
+        [Qwen4-Uncensored]
+        model = /var/lib/models/Qwen4-35B-A3b-Uncensored-GGUF/Qwen4-AD-IQ3_S/Qwen4-35B-A3B-Uncensored-AD-IQ3_S-00001-of-00002.gguf
+        mmproj = /var/lib/models/Qwen4-35B-A3b-Uncensored-GGUF/mmproj-Qwen4-35B-A3B-BF16.gguf
+        load-mode = mmap
+        lazy-mode = on
+        spec-type = draft-mtp
+        spec-draft-n-max = 1
+        n-cpu-moe = 14
+        moe-cache-mib = 8492
+        moe-cache-cpu-share = 0.95
+        override-tensor = per_layer_token_embd=CPU
+        temp = 1.0
+        top-p = 0.95
+        top-k = 20
+        min-p = 0.0
+        ctx-size = 200000
+        cache-type-k = q8_0
       '';
     };
   };
