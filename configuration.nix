@@ -43,6 +43,12 @@
     ];
   };
 
+  boot.initrd.luks.devices."cryptdata" = {
+    device = "/dev/disk/by-uuid/d83ed681-7a97-4689-8c15-8a8a94fcdc37";
+    allowDiscards = true;
+    crypttabExtraOpts = [ "tpm2-device=auto" ];
+  };
+
 
   boot.kernelPackages = pkgs.linuxPackages;
 
