@@ -122,6 +122,7 @@ home.sessionVariables = {
     waybar
     waypaper
     wayvr
+    wpaperd
     xwayland-satellite
 
     # --- WEB BROWSERS & INTERNET TOOLS ---
