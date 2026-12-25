@@ -1,4 +1,4 @@
-{ config, pkgs, lib, ... }:
+{ pkgs, ... }:
 
 {
   imports = [
@@ -52,6 +52,19 @@ home.sessionVariables = {
   #==================================================================================
   #SERVICES
   #==================================================================================
+
+  services.wpaperd = {
+    enable = true;
+    settings = {
+      default = {
+        path = "~/Pictures/wallpapers/";
+        duration = "30m";
+        #mode = "fit";
+        sorting = "random";
+        group = 1;
+      };
+    };
+  };
 
 
 
@@ -122,7 +135,6 @@ home.sessionVariables = {
     waybar
     waypaper
     wayvr
-    wpaperd
     xwayland-satellite
 
     # --- WEB BROWSERS & INTERNET TOOLS ---
@@ -145,7 +157,7 @@ home.sessionVariables = {
     ipcalc
     libguestfs
     liquidctl
-    nvtopPackages.amd
+    nvtop
     openvpn
     oprofile
     proton-vpn
